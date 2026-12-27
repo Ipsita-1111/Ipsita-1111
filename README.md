@@ -1,27 +1,272 @@
-# About Me:
- ## About Me :<br><br> I’m currently working on  <br>- Strengthening my core CS concepts (DSA, Algorithms)  <br>- Building projects in web development & exploring creative tech ideas  <br>- Improving problem-solving and coding consistency  <br><br> I’m looking to collaborate on  <br>- Beginner to intermediate level tech projects  <br>- Open source contributions  <br>- Creative projects combining design + development  <br><br> I’m looking for help with  <br>- Advanced DSA & competitive programming  <br>- Backend development and real-world applications  <br>- Guidance on building impactful projects  <br><br> I’m currently learning  <br>- Data Structures & Algorithms  <br>- Web Development  <br>- Java, C & Python (improving concepts and implementation)  <br><br> Ask me about  <br>- Coding basics (C, Python, Java)  <br>- Getting started with tech & projects  <br>- Books, productivity, and student life  <br><br> Fun fact  <br>- I'm a book lover , a Swiftie , and a huge F1 fan   <br>- I love graphic designing, being creative, and expressing ideas through design + communication  <br>- My speaking and presentation skills are one of my biggest strengths!
+<!--
+Profile README for Ipsita-1111.
+Replace ADD_* placeholders with real links/details before publishing.
+Add the referenced image files to an assets/ folder in your profile repository.
+-->
 
+<div align="center">
+  <img src="assets/profile-banner.png" alt="Ipsita Bajpai — Building intelligent systems and meaningful digital experiences" width="100%">
+</div>
 
-##  Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ipsitabajpai1111) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ipsitabajpai90471@gmail.com) 
+## 01 / ABOUT ME
 
-#  Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![SolidJS](https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white)
-#  GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ipsita-1111&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Ipsita-1111&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ipsita-1111&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I'm a third-year **Computer Science and Engineering undergraduate at South Asian University**, interested in building intelligent systems and meaningful digital experiences.
 
-##  GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Ipsita-1111&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
+My interests span **Artificial Intelligence and Machine Learning, Data Science, and Software Development**. I enjoy applying concepts through hands-on projects, experimenting with technologies, and developing practical solutions to real-world problems.
 
-###  Quote of the Moment
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-###  Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Ipsita-1111&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Alongside my technical interests, I enjoy **UI/UX design and creative problem-solving**. I like looking at technology from both an engineering and user-experience perspective.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ipsita-1111&icon=0&color=11)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 02 / ACADEMIC JOURNEY
+
+### Currently Exploring · Semester 6
+- Large Language Models
+- Mobile Application Development
+- Network & Data Security
+- Cloud Computing
+- Automata Theory
+
+### Academic Foundations
+Topics and subjects explored across previous semesters:
+
+- **Programming:** C Programming, Python Programming, Java Programming, Object-Oriented Programming
+- **Core Computer Science:** Data Structures & Algorithms, Database Management Systems, Operating Systems
+- **Networking:** Computer Networks
+- **AI & Data:** Machine Learning, Neural Networks, Deep Learning, Data Science
+- **Software Engineering:** Software Engineering
+- **Mathematics:** Probability & Statistics
+- **Design:** Visual Communication & Graphic Design
+
+### Independent Learning
+Exploring topics beyond coursework through personal projects, technical reading, and experimentation.
+
+---
+
+## 03 / TECH STACK
+
+### Languages
+![Python](https://img.shields.io/badge/Python-121112?style=flat-square&logo=python&logoColor=F7F0E7)
+![Java](https://img.shields.io/badge/Java-121112?style=flat-square&logo=openjdk&logoColor=F7F0E7)
+![C](https://img.shields.io/badge/C-121112?style=flat-square&logo=c&logoColor=F7F0E7)
+![JavaScript](https://img.shields.io/badge/JavaScript-121112?style=flat-square&logo=javascript&logoColor=F7F0E7)
+![HTML5](https://img.shields.io/badge/HTML5-121112?style=flat-square&logo=html5&logoColor=F7F0E7)
+![CSS3](https://img.shields.io/badge/CSS3-121112?style=flat-square&logo=css3&logoColor=F7F0E7)
+
+### AI, Machine Learning & Data
+![TensorFlow](https://img.shields.io/badge/TensorFlow-121112?style=flat-square&logo=tensorflow&logoColor=F7F0E7)
+![Keras](https://img.shields.io/badge/Keras-121112?style=flat-square&logo=keras&logoColor=F7F0E7)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-121112?style=flat-square&logo=scikitlearn&logoColor=F7F0E7)
+![NumPy](https://img.shields.io/badge/NumPy-121112?style=flat-square&logo=numpy&logoColor=F7F0E7)
+![Pandas](https://img.shields.io/badge/Pandas-121112?style=flat-square&logo=pandas&logoColor=F7F0E7)
+
+### Databases
+![MySQL](https://img.shields.io/badge/MySQL-121112?style=flat-square&logo=mysql&logoColor=F7F0E7)
+![MongoDB](https://img.shields.io/badge/MongoDB-121112?style=flat-square&logo=mongodb&logoColor=F7F0E7)
+
+### Development Tools
+![Git](https://img.shields.io/badge/Git-121112?style=flat-square&logo=git&logoColor=F7F0E7)
+![GitHub](https://img.shields.io/badge/GitHub-121112?style=flat-square&logo=github&logoColor=F7F0E7)
+![VS Code](https://img.shields.io/badge/VS_Code-121112?style=flat-square&logo=visualstudiocode&logoColor=F7F0E7)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-121112?style=flat-square&logo=intellijidea&logoColor=F7F0E7)
+![Jupyter](https://img.shields.io/badge/Jupyter-121112?style=flat-square&logo=jupyter&logoColor=F7F0E7)
+
+### Design & Creative Tools
+![Figma](https://img.shields.io/badge/Figma-121112?style=flat-square&logo=figma&logoColor=F7F0E7)
+![Canva](https://img.shields.io/badge/Canva-121112?style=flat-square&logo=canva&logoColor=F7F0E7)
+![Adobe](https://img.shields.io/badge/Adobe-121112?style=flat-square&logo=adobe&logoColor=F7F0E7)
+
+### Currently Learning
+- Large Language Models and advanced NLP concepts
+- Mobile application development
+- Cloud platforms and services
+- Network and data security
+
+---
+
+## 04 / FEATURED PROJECTS
+
+A selection of completed academic and personal projects.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### LifeSync
+A smart college-life companion concept bringing together academic support, campus navigation, productivity, and student wellbeing features.
+
+**Focus:** AI-assisted features · Campus services · Student experience
+
+**Technologies:** ADD PROJECT TECHNOLOGIES
+
+[Repository](ADD_LIFESYNC_REPOSITORY_URL) · [Demo](ADD_LIFESYNC_DEMO_URL)
+
+</td>
+<td width="50%" valign="top">
+
+### Smart Campus Operating System
+A full-stack campus management project intended to bring academic and administrative workflows and campus resources into a unified platform.
+
+**Focus:** Full-stack development · Campus management · Database design
+
+**Technologies:** ADD PROJECT TECHNOLOGIES
+
+[Repository](ADD_SMART_CAMPUS_REPOSITORY_URL) · [Demo](ADD_SMART_CAMPUS_DEMO_URL)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Student Health & Record Management System
+A system for managing student health records and related information, with an emphasis on organised record keeping and access.
+
+**Focus:** Application development · Database management
+
+**Technologies:** ADD PROJECT TECHNOLOGIES
+
+[Repository](ADD_HEALTH_RECORDS_REPOSITORY_URL) · [Demo](ADD_HEALTH_RECORDS_DEMO_URL)
+
+</td>
+<td width="50%" valign="top">
+
+### ReadRiot
+A reader-themed web experience designed around books, with a distinctive visual identity and an engaging landing-page interface.
+
+**Focus:** Front-end development · UI design · Creative development
+
+**Technologies:** HTML · CSS · JavaScript
+
+[Repository](ADD_READRIOT_REPOSITORY_URL) · [Demo](ADD_READRIOT_DEMO_URL)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 05 / CURRENTLY BUILDING
+
+<div align="center">
+  <img src="assets/mallow/currently-building.png" alt="Mallow working beside a laptop" width="260">
+  <br>
+  *Something new is in the works. Details coming soon.*
+</div>
+
+---
+
+## 06 / EXPERIENCE
+
+### UI/UX Design Intern · Prep Central
+**June 2026 – December 2026** · Previously Dalton Prep
+
+- Contributed to UI/UX research and design work for a mock-exam platform focused on national and international examinations, including SAT and AP.
+- Worked on user-facing interface concepts, wireframes, and design improvements.
+- Explored user flows and ways to make the examination experience clearer and easier to navigate.
+
+### Growth & Outreach Strategy Intern · Agevell
+**May 2026 – August 2026** · Previously AgeWell
+
+- Created social media content to support brand communication and visibility.
+- Maintained an outreach tracker and supported outreach activities.
+- Contributed to growth and engagement initiatives.
+
+---
+
+## 07 / BEYOND CODE
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Books & Reading**
+
+An avid reader who enjoys discovering stories, exploring different genres, and keeping a reading journal.
+
+</td>
+<td width="50%" valign="top">
+
+**Music**
+
+Usually accompanied by a playlist. Music is a constant source of inspiration and part of my everyday routine.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Formula 1**
+
+Following the strategy, competition, engineering, and stories behind the sport.
+
+</td>
+<td width="50%" valign="top">
+
+**Graphic Design**
+
+Enjoy experimenting with visual identities, layouts, typography, and creative digital experiences.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Public Speaking**
+
+Interested in communication, presentations, hosting, and making ideas engaging for an audience.
+
+</td>
+<td width="50%" valign="top">
+
+**Writing & Storytelling**
+
+Enjoy writing, journaling, and finding thoughtful ways to turn ideas into stories.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 08 / GITHUB ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ipsita-1111&bg_color=121112&color=F7F0E7&line=8C4055&point=C8B4D8&area=true&area_color=401D29&hide_border=true" alt="GitHub contribution activity graph" width="100%">
+
+<br>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ipsita-1111&show_icons=true&hide_border=true&bg_color=121112&title_color=BF8F8F&text_color=F7F0E7&icon_color=C8B4D8&include_all_commits=true" alt="GitHub statistics">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ipsita-1111&layout=compact&hide_border=true&bg_color=121112&title_color=BF8F8F&text_color=F7F0E7" alt="Most used programming languages">
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=Ipsita-1111&theme=dark&hide_border=true&background=121112&ring=8C4055&fire=BF8F8F&currStreakLabel=F7F0E7&sideLabels=F7F0E7&dates=A49AA0" alt="GitHub contribution streak" width="70%">
+
+<br>
+
+<a href="https://github.com/Ipsita-1111?tab=repositories">Explore my repositories and contribution activity</a>
+
+</div>
+
+---
+
+## 09 / LET'S CONNECT
+
+I'm always happy to connect with people who enjoy building, learning, exchanging ideas, and creating useful things.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-121112?style=for-the-badge&logo=linkedin&logoColor=F7F0E7)](ADD_LINKEDIN_PROFILE_URL)
+[![Email](https://img.shields.io/badge/Email-121112?style=for-the-badge&logo=gmail&logoColor=F7F0E7)](mailto:ADD_EMAIL_ADDRESS)
+[![GitHub](https://img.shields.io/badge/GitHub-121112?style=for-the-badge&logo=github&logoColor=F7F0E7)](https://github.com/Ipsita-1111)
+[![Portfolio](https://img.shields.io/badge/Portfolio-121112?style=for-the-badge&logo=googlechrome&logoColor=F7F0E7)](ADD_PORTFOLIO_URL)
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Ipsita-1111&label=PROFILE%20VIEWS&color=762C45&style=flat-square" alt="Profile views">
+
+<br><br>
+
+*Building, learning, and figuring things out — one project at a time.*
+
+</div>
