@@ -86,62 +86,62 @@ Exploring topics beyond coursework through personal projects, technical reading,
 
 ## 04 / FEATURED PROJECTS
 
-A selection of completed academic and personal projects.
+A selection of academic, collaborative, and personal projects. For team projects, the links lead to the original shared repositories.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Fuzzy Smart Irrigation System
+A Python-based fuzzy decision-support prototype that estimates irrigation demand using soil moisture and ambient temperature. It implements a **Mamdani Fuzzy Inference System**, compares its output with a moisture-threshold baseline, and presents an interactive workflow in a Jupyter/Google Colab notebook.
+
+**Focus:** Fuzzy Logic · Intelligent Decision Support · Agricultural Applications  
+**Technologies:** Python · Jupyter Notebook · Mamdani Fuzzy Inference
+
+[View Collaborative Project Repository](https://github.com/ANUJA-KUMARI/Fuzzy-Smart-Irrigation-)
+
+### Healthcare Centre Management System
+A collaborative healthcare-centre management application with a web frontend and a Node.js/Express backend. The repository includes the frontend entry point, backend structure, and database-related setup.
+
+**Focus:** Web Application Development · Backend Development · Database Integration  
+**Technologies:** JavaScript · Node.js · Express
+
+[View Collaborative Project Repository](https://github.com/waydansh13/healthcare-centre-management)
+
+### SmartSort
+A collaborative project. I'm including the shared repository here as a showcase of my team-based project experience; the repository contains the project implementation and documentation.
+
+**Focus:** Collaborative Development · Software Project
+
+[View Collaborative Project Repository](https://github.com/saumyasau/SmartSort)
 
 ### LifeSync
 A smart college-life companion concept bringing together academic support, campus navigation, productivity, and student wellbeing features.
 
-**Focus:** AI-assisted features · Campus services · Student experience
-
+**Focus:** AI-assisted features · Campus services · Student experience  
 **Technologies:** ADD PROJECT TECHNOLOGIES
 
 [Repository](ADD_LIFESYNC_REPOSITORY_URL) · [Demo](ADD_LIFESYNC_DEMO_URL)
 
-</td>
-<td width="50%" valign="top">
-
 ### Smart Campus Operating System
 A full-stack campus management project intended to bring academic and administrative workflows and campus resources into a unified platform.
 
-**Focus:** Full-stack development · Campus management · Database design
-
+**Focus:** Full-stack development · Campus management · Database design  
 **Technologies:** ADD PROJECT TECHNOLOGIES
 
 [Repository](ADD_SMART_CAMPUS_REPOSITORY_URL) · [Demo](ADD_SMART_CAMPUS_DEMO_URL)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### Student Health & Record Management System
 A system for managing student health records and related information, with an emphasis on organised record keeping and access.
 
-**Focus:** Application development · Database management
-
+**Focus:** Application development · Database management  
 **Technologies:** ADD PROJECT TECHNOLOGIES
 
 [Repository](ADD_HEALTH_RECORDS_REPOSITORY_URL) · [Demo](ADD_HEALTH_RECORDS_DEMO_URL)
 
-</td>
-<td width="50%" valign="top">
-
 ### ReadRiot
 A reader-themed web experience designed around books, with a distinctive visual identity and an engaging landing-page interface.
 
-**Focus:** Front-end development · UI design · Creative development
-
+**Focus:** Front-end development · UI design · Creative development  
 **Technologies:** HTML · CSS · JavaScript
 
 [Repository](ADD_READRIOT_REPOSITORY_URL) · [Demo](ADD_READRIOT_DEMO_URL)
-
-</td>
-</tr>
-</table>
 
 ---
 
